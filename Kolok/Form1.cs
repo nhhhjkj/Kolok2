@@ -12,13 +12,14 @@ namespace Kolok
 {
     public partial class Form1 : Form
     {
-        //private List<Car> cars = new List<Car> ();
-        //private int revenue = 0;
+        private List<Car> cars = new List<Car>();
+        private int revenue = 0;
+        private const int HourPrice = 100;
 
-        //private const int Hou
         public Form1()
         {
             InitializeComponent();
+
         }
 
         private void lblEntryColor_Click(object sender, EventArgs e)
