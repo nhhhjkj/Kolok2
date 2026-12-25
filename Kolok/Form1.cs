@@ -20,6 +20,18 @@ namespace Kolok
         {
             InitializeComponent();
 
+            btnBack.Click += btnBack_Click;
+            btnEntry.Click += btnEntry_Click;
+        }
+
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void btnEntry_Click(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
         }
 
         private void lblEntryColor_Click(object sender, EventArgs e)
